@@ -9,10 +9,11 @@ Cargo.lock
 # IDE files
 **/*.swp
 .idea/
-.vscode/
 *.iml
 
 # OS files
 .DS_Store
 Thumbs.db
 test_snapshots/
+config.bat
+node_modules
